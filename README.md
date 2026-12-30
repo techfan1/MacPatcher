@@ -4,14 +4,14 @@ A tool that allows you to install macOS on an unsupported mac.
 WARNING: Because this project is still in beta, back up all of your important data in case something goes wrong.
 
 # macOS Patching Status
-| Version | Status | Notes |
+| Version | Status | 
 | :--- | :--- | :--- |
-macOS 10.12 Sierra | Supported in beta | Keyboard, trackpad, Bluetooth, middle USB port, and Wi-Fi don't work on some models.
-macOS 10.13 High Sierra | Not yet | - |
-macOS 10.14 Mojave | Not yet | - |
-macOS 10.15 Catalina | Not yet | - |
-macOS 11 Big Sur | Not yet | - |
-macOS 12 Monterey | Not yet | - |
+macOS 10.12 Sierra | Supported in beta |
+macOS 10.13 High Sierra | Not yet | 
+macOS 10.14 Mojave | Not yet | 
+macOS 10.15 Catalina | Not yet | 
+macOS 11 Big Sur | Not yet | 
+macOS 12 Monterey | Not yet | 
 
 # macOS Sierra
 
@@ -31,8 +31,8 @@ While this patcher does work on Mac desktops, because macOS thinks your Mac is a
 
 
 ## Tested Devices
-| Model | Identifier | Notes | Tested by |
-| :--- | :--- | :--- | :--- |
-MacBook Pro (17", Mid 2009) | `MacBookPro5,2` | Everything works except keyboard, trackpad, middle USB port and Bluetooth. | [@hashTTTB](https://github.com/hashTTTB/) |
-MacBook (13", Aliminium, Late 2008) | `MacBook5,1` | Hasn't been installed yet, usb devices don't work. | [@hashTTTB](https://github.com/hashTTTB/) |
+| Model | Identifier | Notes | Version | Tested by |
+| :--- | :--- | :--- | :--- | :--- |
+MacBook Pro (17", Mid 2009) | `MacBookPro5,2` | Everything works except keyboard, trackpad, middle USB port and Bluetooth. | v0.1.0 | [@hashTTTB](https://github.com/hashTTTB/) |
+MacBook (13", Aliminium, Late 2008) | `MacBook5,1` | Hasn't been installed yet, usb devices don't work. | v0.1.0 | [@hashTTTB](https://github.com/hashTTTB/) |
 
