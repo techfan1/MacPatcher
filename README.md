@@ -5,7 +5,7 @@ WARNING: Because this project is still in beta, back up all of your important da
 
 # macOS Patching Status
 | Version | Status | 
-| :--- | :--- | :--- |
+| :--- | :--- |
 macOS 10.12 Sierra | Supported in beta |
 macOS 10.13 High Sierra | Not yet | 
 macOS 10.14 Mojave | Not yet | 
